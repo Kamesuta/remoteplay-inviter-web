@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **このリポジトリは移転しました。** 今後は [Kamesuta/remoteplay-inviter](https://github.com/Kamesuta/remoteplay-inviter) の [`web/`](https://github.com/Kamesuta/remoteplay-inviter/tree/master/web) で開発します。
+> This repository has moved to the [`web/`](https://github.com/Kamesuta/remoteplay-inviter/tree/master/web) folder of [Kamesuta/remoteplay-inviter](https://github.com/Kamesuta/remoteplay-inviter).
+
 # Remote Play Inviter - Website
 
 このリポジトリは、「[Steam Remoteplay Inviter](https://steaminviter.app)」ツールの公式紹介ウェブサイトのソースコードです。
